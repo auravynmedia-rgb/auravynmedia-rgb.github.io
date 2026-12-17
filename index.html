@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MMAgenda Bot</title>
+<meta name="description" content="MMAgenda Bot is a private desktop tool that publishes short videos to the MMAgenda YouTube channel.">
+<style>
+  body { max-width: 720px; margin: 0 auto; padding: 40px 20px; font: 17px/1.6 system-ui, sans-serif; color: #1b1b1d; background: #fff; }
+  h1 { font-size: 30px; line-height: 1.2; } h2 { font-size: 20px; margin-top: 32px; }
+  a { color: #b3161d; } footer { margin-top: 48px; font-size: 14px; color: #666; }
+</style>
+</head>
+<body>
+<h1>MMAgenda Bot</h1>
+<p>MMAgenda Bot is a private desktop application used by one person, the owner of the
+<a href="https://www.youtube.com/channel/UC6-JmnkXkqnG5p4aohGXWjQ">MMAgenda YouTube channel</a>,
+to publish and measure that channel's own videos. It is not offered to the public and has no sign-up.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Checks that the authorized YouTube channel is MMAgenda, and refuses to work with any other channel.</li>
+  <li>Uploads short videos about mixed martial arts to MMAgenda and schedules when they become public.</li>
+  <li>Reads statistics of the videos it published (views, watch time and similar) so the owner can improve future videos.</li>
+</ul>
+
+<h2>Google permissions it requests</h2>
+<ul>
+  <li><code>youtube.upload</code>: upload and schedule the owner's videos.</li>
+  <li><code>youtube.readonly</code>: confirm the channel identity and read public counters of those videos.</li>
+  <li><code>yt-analytics.readonly</code>: read YouTube Analytics reports for those videos.</li>
+</ul>
+
+<p>MMAgenda Bot uses YouTube API Services. How it handles data is described in the
+<a href="privacy.html">Privacy Policy</a>. Conditions of use are in the <a href="terms.html">Terms of Service</a>.</p>
+
+<footer>MMAgenda Bot is an independent project. It is not affiliated with or endorsed by YouTube, Google or the UFC.</footer>
+</body>
+</html>
